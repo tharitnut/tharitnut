@@ -2,6 +2,8 @@
 
 # 👋 Hi there, I'm Tharit Ruangphungluang (Nut)
 
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=0EA5E9&center=true&vCenter=true&width=600&lines=Mobile+%26+Full-Stack+Developer;Flutter+%E2%80%A2+React+Native+%E2%80%A2+Next.js+%E2%80%A2+Laravel;IT+Graduate+(2nd+Class+Honours)+%7C+TOEIC+870" alt="Typing SVG" /></a>
+
 💻 I'm an Information Technology graduate from Thai-Nichi Institute of Technology in Bangkok, Thailand, specializing in Mobile and Full-Stack Development with Flutter, React Native, Next.js, and Laravel.
 
 </div>
